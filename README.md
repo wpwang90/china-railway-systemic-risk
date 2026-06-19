@@ -77,3 +77,17 @@ The figure-generation script exports the five main figures:
 ## Citation and license
 
 Please cite the associated manuscript when using this workflow. The code is prepared for public release under the GNU Affero General Public License v3.0, consistent with the previous project license used by the author group.
+
+## Public-event validation and uncertainty supplement
+
+The revision adds a conservative public-event spatial validation and uncertainty analysis.
+The script is available at `scripts/validation/supplement_event_validation_and_uncertainty.py`.
+It produces:
+
+- `data/validation/public_event_validation_summary.csv`: top-k hit rates and rank tests for public disruption cases.
+- `data/validation/public_event_validation_city_ranks.csv`: affected-city ranks for each event.
+- `data/validation/public_event_evidence_manifest.csv`: reported event/corridor labels used for validation.
+- `data/validation/sensitivity_ratios_to_baseline.csv`: SLP/ILP sensitivity ratios.
+- `data/validation/city_service_loss_inequality_summary.csv`: top-city concentration and Gini coefficients for PL, SL and IL.
+
+The validation supports spatial prioritization of high-risk cities and corridors. It is not intended to reconstruct exact observed cancellation counts, passenger volumes or event-specific welfare losses.
