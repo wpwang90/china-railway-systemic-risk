@@ -1,0 +1,15 @@
+adjustText
+geopandas
+matplotlib
+networkx
+numpy
+openpyxl
+pandas
+pyogrio
+python-docx
+rasterio
+scikit-learn
+scipy
+seaborn
+shapely
+tqdm

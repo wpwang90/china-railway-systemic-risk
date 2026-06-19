@@ -1,0 +1,353 @@
+﻿city_id,city,urban_cluster,shape_key,rogers_shape,calibration_basis,pre_calibration_damage_rate,target_damage_rate,damage_rate,rogers_area_fraction,rogers_depth,raw_full_scaling_factor,applied_partial_scaling_factor,partial_calibration_weight
+100,武汉市,长江中游,wuhanshi,Wuhanshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+101,恩施土家族苗族自治州,其他城市,enshitujiazumiaozushi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+103,黄冈市,长江中游,huanggangshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+104,宜昌市,其他城市,yichangshi,Yichangshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+105,荆门市,其他城市,jingmenshi,Jingmenshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+106,孝感市,长江中游,xiaoganshi,Xiaoganshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+107,神农架林区,其他城市,shennongjialinqushi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+109,随州市,其他城市,suizhoushi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+110,襄阳市,其他城市,xiangyangshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+111,十堰市,其他城市,shiyanshi,Shiyanshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+112,攀枝花市,其他城市,panzhihuashi,Panzhihuashi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+113,宜宾市,成渝,yibinshi,Yibinshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+114,凉山彝族自治州,其他城市,liangshanyizushi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+115,泸州市,成渝,luzhoushi,Luzhoushi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+116,自贡市,成渝,zigongshi,Zigongshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+117,乐山市,其他城市,leshanshi,Leshanshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+118,内江市,成渝,neijiangshi,Neijiangshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+119,眉山市,成渝,meishanshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+12,重庆市,成渝,chongqingshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+120,资阳市,成渝,ziyangshi,Ziyangshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+122,广安市,成渝,guanganshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+123,雅安市,其他城市,yaanshi,Yaanshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+124,遂宁市,成渝,suiningshi,Suiningshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+125,成都市,成渝,chengdushi,Chengdushi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+126,德阳市,成渝,deyangshi,Deyangshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+127,南充市,成渝,nanchongshi,Nanchongshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+128,达州市,成渝,dazhoushi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+129,巴中市,其他城市,bazhongshi,Bazhongshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+13,咸宁市,长江中游,xianningshi,Xianningshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+130,广元市,其他城市,guangyuanshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+131,绵阳市,成渝,mianyangshi,Mianyangshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+133,阿坝藏族羌族自治州,其他城市,abazangzuqiangzushi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+134,黄山市,其他城市,huangshanshi,Huangshanshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+136,池州市,其他城市,chizhoushi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+137,铜陵市,其他城市,tonglingshi,Tonglingshi,Rogers & Hacker 2025 city ADM2 benchmark,0.3333333333333333,0.0004617675093871,0.016666666666666666,0.0008158411225061,1.0865246057510376,0.0013853025281613002,0.05,0.75
+138,安庆市,其他城市,anqingshi,Anqingshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,2.0792264719135782e-05,0.0,0.000256431738177,0.8684186935424805,1.0,0.0,0.75
+139,宣城市,长三角,xuanchengshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.7142857142857143,0.12621819203554896,0.19467467454876966,,,0.17670546884976854,0.2725445443682775,0.75
+140,芜湖市,长三角,wuhushi,Wuhushi,Rogers & Hacker 2025 city ADM2 benchmark,0.8571428571428571,0.0001829055879282,0.04285714285714286,0.0025407369798996,0.9569641351699828,0.0002133898525829,0.05,0.75
+141,马鞍山市,长三角,maanshanshi,Maanshanshi,Rogers & Hacker 2025 city ADM2 benchmark,1.0,0.0001445431932128,0.05,0.0010168813277497,8.181047439575195,0.0001445431932128,0.05,0.75
+142,合肥市,长三角,hefeishi,Hefeishi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+143,六安市,其他城市,luanshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+144,淮南市,其他城市,huainanshi,Huainanshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0003871648815348,0.0,0.0016238933360352,4.745936870574951,1.0,0.0,0.75
+145,滁州市,长三角,chuzhoushi,Chuzhoushi,Rogers & Hacker 2025 city ADM2 benchmark,0.6666666666666666,0.0,0.03333333333333333,0.0,0.0,0.0,0.05,0.75
+146,蚌埠市,其他城市,bengbushi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+147,阜阳市,其他城市,fuyangshi,Fuyangshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0415283070279434,0.0,0.0101003536663313,1.206457495689392,1.0,0.0,0.75
+148,亳州市,其他城市,bozhoushi,Bozhoushi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+149,淮北市,其他城市,huaibeishi,Huaibeishi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+151,宿州市,其他城市,suzhoushi,Suzhoushi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+155,驻马店市,其他城市,zhumadianshi,Zhumadianshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+156,南阳市,其他城市,nanyangshi,Nanyangshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+157,漯河市,中原,taheshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+158,周口市,中原,zhoukoushi,Zhoukoushi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+159,平顶山市,中原,pingdingshanshi,Pingdingshanshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+160,许昌市,中原,xuchangshi,Xuchangshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+161,商丘市,中原,shangqiushi,Shangqiushi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+162,郑州市,中原,zhengzhoushi,Zhengzhoushi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+163,开封市,中原,kaifengshi,Kaifengshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+164,洛阳市,中原,luoyangshi,Luoyangshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+165,三门峡市,其他城市,sanmenxiashi,Sanmenxiashi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+166,济源市,其他城市,jiyuanshi,Jiyuanshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+167,焦作市,中原,jiaozuoshi,Jiaozuoshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+168,新乡市,中原,xinxiangshi,Xinxiangshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+169,鹤壁市,其他城市,hebishi,Hebishi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+17,信阳市,其他城市,xinyangshi,Xinyangshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+170,濮阳市,其他城市,puyangshi,Puyangshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+171,安阳市,其他城市,anyangshi,Anyangshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+172,林芝市,其他城市,linzhishi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+174,拉萨市,其他城市,lasashi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+176,日喀则市,其他城市,rikazeshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+179,那曲市,其他城市,naqushi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+18,山南市,其他城市,shannanshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+186,玉树藏族自治州,其他城市,yushuzangzushi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+187,海东市,其他城市,haidongshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+189,西宁市,其他城市,xiningshi,Xiningshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+190,海北藏族自治州,其他城市,haibeizangzushi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+191,海西蒙古族藏族自治州,其他城市,haiximengguzuzangzushi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+192,中卫市,其他城市,zhongweishi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+193,吴忠市,其他城市,wuzhongshi,Wuzhongshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+194,银川市,其他城市,yinchuanshi,Yinchuanshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+195,石嘴山市,其他城市,shizuishanshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+196,汉中市,其他城市,hanzhongshi,Hanzhongshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+197,商洛市,其他城市,shangluoshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+198,西安市,关中,xianshi,Xianshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+199,宝鸡市,关中,baojishi,Baojishi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+2,香港特别行政区,其他城市,xianggangshi,,Rogers & Hacker 2025 China positive ADM2 mean,1.0,0.12621819203554896,0.2117587995213859,,,0.12621819203554896,0.2117587995213859,0.75
+200,咸阳市,关中,xianyangshi,Xianyangshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+201,铜川市,关中,tongchuanshi,Tongchuanshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+202,渭南市,关中,weinanshi,Weinanshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+203,延安市,其他城市,yananshi,Yananshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+204,榆林市,其他城市,yulinshi,Yulinshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+205,晋城市,其他城市,jinchengshi,Jinchengshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+206,临汾市,其他城市,linfenshi,Linfenshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+207,长治市,其他城市,zhangzhishi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+208,晋中市,其他城市,jinzhongshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+209,太原市,其他城市,taiyuanshi,Taiyuanshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+21,固原市,其他城市,guyuanshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+210,阳泉市,其他城市,yangquanshi,Yangquanshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+211,吕梁市,其他城市,lvliangshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+212,忻州市,其他城市,xinzhoushi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+213,朔州市,其他城市,shuozhoushi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+214,大同市,其他城市,datongshi,Datongshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+217,衡水市,京津冀,hengshuishi,Hengshuishi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+218,陇南市,其他城市,longnanshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+219,天水市,其他城市,tianshuishi,Tianshuishi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+22,安康市,其他城市,ankangshi,Ankangshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+220,甘南藏族自治州,其他城市,gannanzangzushi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+221,平凉市,其他城市,pingliangshi,Pingliangshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+222,定西市,其他城市,dingxishi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+223,临夏回族自治州,其他城市,linxiahuizushi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+224,兰州市,其他城市,lanzhoushi,Lanzhoushi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+225,庆阳市,其他城市,qingyangshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+226,白银市,其他城市,baiyinshi,Baiyinshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+227,金昌市,其他城市,jinchangshi,Jinchangshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+228,武威市,其他城市,wuweishi,Wuweishi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+229,张掖市,其他城市,zhangyeshi,Zhangyeshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+23,天津市,京津冀,tianjinshi,Tianjinshi,Rogers & Hacker 2025 city ADM2 benchmark,0.7857142857142857,0.1645196248771852,0.24320888982545294,0.361406499054428,1.1149872541427612,0.2093886134800539,0.30953858705057646,0.75
+230,嘉峪关市,其他城市,jiayuguanshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+231,酒泉市,其他城市,jiuquanshi,Jiuquanshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+235,通化市,其他城市,tonghuashi,Tonghuashi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+236,辽源市,其他城市,liaoyuanshi,Liaoyuanshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+237,四平市,其他城市,sipingshi,Sipingshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+238,延边朝鲜族自治州,其他城市,yanbianchaoxianzushi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+239,吉林市,其他城市,jilinshi,Jilinshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,2.2165362000518807e-05,0.0,0.0007956307181013,4.239100456237793,1.0,0.0,0.75
+24,运城市,其他城市,yunchengshi,Yunchengshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+240,长春市,其他城市,changchunshi,Changchunshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+241,松原市,其他城市,songyuanshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+242,白城市,其他城市,baichengshi,Baichengshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+248,和田地区,其他城市,hetianshi,Hetianshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+249,图木舒克市,其他城市,tumushukeshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+25,北京市,京津冀,beijingshi,Beijingshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+250,喀什地区,其他城市,kashishi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+251,阿拉尔市,其他城市,alaershi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+252,克孜勒苏柯尔克孜自治州,其他城市,kezileisukeerkezishi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+253,铁门关市,其他城市,tiemenguanshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+256,阿克苏地区,其他城市,akesushi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+257,巴音郭楞蒙古自治州,其他城市,bayinguolengmenggushi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+258,吐鲁番市,其他城市,tulufanshi,Tulufanshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+259,可克达拉市,其他城市,kekedalashi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+263,克拉玛依市,其他城市,kelamayishi,Kelamayishi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,2.027794333782648e-05,0.0,0.000136650008001,2.6445443630218506,1.0,0.0,0.75
+264,石河子市,其他城市,shihezishi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+265,五家渠市,其他城市,wujiaqushi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+266,双河市,其他城市,shuangheshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+271,伊犁哈萨克自治州,其他城市,yilihasakeshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+274,乌鲁木齐市,其他城市,wulumuqishi,Wulumuqishi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+276,哈密市,其他城市,hamishi,Hamishi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+277,昌吉回族自治州,其他城市,changjihuizushi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+278,博尔塔拉蒙古自治州,其他城市,boertalamenggushi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+281,塔城地区,其他城市,tachengshi,Tachengshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+282,北屯市,其他城市,beitunshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+283,阿勒泰地区,其他城市,aleitaishi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+284,鄂尔多斯市,其他城市,eerduosishi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+285,呼和浩特市,其他城市,huhehaoteshi,Huhehaoteshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+286,巴彦淖尔市,其他城市,bayannaoershi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+287,包头市,其他城市,baotoushi,Baotoushi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+288,阿拉善盟,其他城市,alashanmengshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+289,乌兰察布市,其他城市,wulanchabushi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+29,白山市,其他城市,baishanshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+290,赤峰市,其他城市,chifengshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+291,通辽市,其他城市,tongliaoshi,Tongliaoshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+292,锡林郭勒盟,其他城市,xilinguoleimengshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+293,兴安盟,其他城市,xinganmengshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+294,七台河市,其他城市,qitaiheshi,Qitaiheshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+295,鸡西市,其他城市,jixishi,Jixishi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+296,哈尔滨市,其他城市,haerbinshi,Haerbinshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+297,大庆市,其他城市,daqingshi,Daqingshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+298,双鸭山市,其他城市,shuangyashanshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+299,绥化市,其他城市,suihuashi,Suihuashi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+300,鹤岗市,其他城市,hegangshi,Hegangshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+301,佳木斯市,其他城市,jiamusishi,Jiamusishi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+302,齐齐哈尔市,其他城市,qiqihaershi,Qiqihaershi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+303,伊春市,其他城市,yichunshi,Yichunshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+304,黑河市,其他城市,heiheshi,Heiheshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+305,大兴安岭地区,其他城市,daxinganlingshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+309,邯郸市,京津冀,handanshi,Handanshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+31,乌海市,其他城市,wuhaishi,Wuhaishi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+310,石家庄市,京津冀,shijiazhuangshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+311,廊坊市,京津冀,langfangshi,Langfangshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+312,秦皇岛市,京津冀,qinhuangdaoshi,Qinhuangdaoshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.1631317970583514,0.0,0.0819710987272969,0.9384504556655884,1.0,0.0,0.75
+313,张家口市,京津冀,zhangjiakoushi,Zhangjiakoushi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+314,邢台市,京津冀,xingtaishi,Xingtaishi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+316,保定市,京津冀,baodingshi,Baodingshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+318,承德市,京津冀,chengdeshi,Chengdeshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+319,沧州市,京津冀,cangzhoushi,,Rogers & Hacker 2025 China positive ADM2 mean,0.2666666666666666,0.12621819203554896,0.15217161482480068,,,0.4733182201333087,0.5706435555930027,0.75
+32,牡丹江市,其他城市,mudanjiangshi,Mudanjiangshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+321,呼伦贝尔市,其他城市,hulunbeiershi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+327,大连市,其他城市,dalianshi,Dalianshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0747520134627078,0.0,0.0698801194509069,2.618424654006958,1.0,0.0,0.75
+330,葫芦岛市,其他城市,huludaoshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+332,辽阳市,其他城市,liaoyangshi,Liaoyangshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0003527896890558,0.0,0.0008254919128615,8.191431999206543,1.0,0.0,0.75
+333,阜新市,其他城市,fuxinshi,Fuxinshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+334,铁岭市,其他城市,tielingshi,Tielingshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+335,锦州市,其他城市,jinzhoushi,Jinzhoushi,Rogers & Hacker 2025 city ADM2 benchmark,0.2857142857142857,0.0,0.014285714285714285,0.0,0.0,0.0,0.05,0.75
+336,抚顺市,其他城市,fushunshi,Fushunshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0011940887062913,0.0,0.0019995521352843,13.787137985229492,1.0,0.0,0.75
+337,本溪市,其他城市,benxishi,Benxishi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+338,鞍山市,其他城市,anshanshi,Anshanshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+339,营口市,其他城市,yingkoushi,Yingkoushi,Rogers & Hacker 2025 city ADM2 benchmark,0.6666666666666666,0.7329753741660507,0.7158041684112552,0.7266758089733284,2.118809938430786,1.0994630612490761,1.0737062526168828,0.75
+340,丹东市,其他城市,dandongshi,Dandongshi,Rogers & Hacker 2025 city ADM2 benchmark,0.5,0.0163720479057409,0.038487504806414136,0.0125632641117731,1.113221287727356,0.0327440958114818,0.07697500961282827,0.75
+341,朝阳市,其他城市,zhaoyangshi,Zhaoyangshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+342,沈阳市,其他城市,shenyangshi,Shenyangshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+343,无锡市,长三角,wuxishi,Wuxishi,Rogers & Hacker 2025 city ADM2 benchmark,1.0,0.0089112514628806,0.05,0.020505725095463,1.2074849605560305,0.0089112514628806,0.05,0.75
+344,南京市,长三角,nanjingshi,Nanjingshi,Rogers & Hacker 2025 city ADM2 benchmark,1.0,0.0003110695550241,0.05,0.0007539028922018,1.451114058494568,0.0003110695550241,0.05,0.75
+345,盐城市,其他城市,yanchengshi,Yanchengshi,Rogers & Hacker 2025 city ADM2 benchmark,1.0,0.1068262807425986,0.1868566597856099,0.2206007107142989,0.6616932153701782,0.1068262807425986,0.1868566597856099,0.75
+346,徐州市,其他城市,xuzhoushi,Xuzhoushi,Rogers & Hacker 2025 city ADM2 benchmark,0.1,0.0,0.005000000000000001,0.0,0.0,0.0,0.05,0.75
+349,苏州市,长三角,suzhoushi,Suzhoushi,Rogers & Hacker 2025 city ADM2 benchmark,1.0,0.0,0.05,0.0,0.0,0.0,0.05,0.75
+350,常州市,长三角,changzhoushi,Changzhoushi,Rogers & Hacker 2025 city ADM2 benchmark,1.0,0.0463383904391828,0.09987475072889876,0.0957423604136081,0.7775874733924866,0.0463383904391828,0.09987475072889876,0.75
+352,扬州市,长三角,yangzhoushi,Yangzhoushi,Rogers & Hacker 2025 city ADM2 benchmark,1.0,0.0015845190919164,0.05,0.0051123108259154,0.7796088457107544,0.0015845190919164,0.05,0.75
+353,连云港市,其他城市,lianyungangshi,Lianyungangshi,Rogers & Hacker 2025 city ADM2 benchmark,1.0,0.3168818113200194,0.42235047202933057,0.5293634554144752,2.3030552864074707,0.3168818113200194,0.42235047202933057,0.75
+354,泰州市,长三角,taizhoushi,Taizhoushi,Rogers & Hacker 2025 city ADM2 benchmark,1.0,0.5098574801242727,0.6033740060677525,0.3350323295797849,2.02966046333313,0.5098574801242727,0.6033740060677525,0.75
+355,宿迁市,其他城市,suqianshi,,Rogers & Hacker 2025 China positive ADM2 mean,1.0,0.12621819203554896,0.2117587995213859,,,0.12621819203554896,0.2117587995213859,0.75
+356,镇江市,长三角,zhenjiangshi,Zhenjiangshi,Rogers & Hacker 2025 city ADM2 benchmark,1.0,0.0035048042434215,0.05,0.0078521207986861,0.8001025319099426,0.0035048042434215,0.05,0.75
+357,淮安市,其他城市,huaianshi,Huaianshi,Rogers & Hacker 2025 city ADM2 benchmark,1.0,0.1098345732354164,0.1907894254597791,0.1852402841512357,1.744489312171936,0.1098345732354164,0.1907894254597791,0.75
+365,温州市,其他城市,wenzhoushi,Wenzhoushi,Rogers & Hacker 2025 city ADM2 benchmark,0.4285714285714285,0.3231705292846927,0.3468004208425702,0.3378638089828255,1.22538959980011,0.7540645683309498,0.8092009819659972,0.75
+372,金华市,长三角,jinhuashi,Jinhuashi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+382,宁波市,长三角,ningboshi,Ningboshi,Rogers & Hacker 2025 city ADM2 benchmark,0.5,0.5823148875021474,0.5605455654697971,0.5209415459137265,1.5074836015701294,1.1646297750042949,1.1210911309395941,0.75
+391,湖州市,长三角,huzhoushi,Huzhoushi,Rogers & Hacker 2025 city ADM2 benchmark,1.0,0.0163649996440472,0.05,0.0098622973241512,1.123796820640564,0.0163649996440472,0.05,0.75
+392,衢州市,其他城市,quzhoushi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+393,绍兴市,长三角,shaoxingshi,Shaoxingshi,Rogers & Hacker 2025 city ADM2 benchmark,0.5,0.2777875404911203,0.3217563102654117,0.3964865054486859,0.9538872838020324,0.5555750809822406,0.6435126205308234,0.75
+394,嘉兴市,长三角,jiaxingshi,Jiaxingshi,Rogers & Hacker 2025 city ADM2 benchmark,1.0,0.2729211880653903,0.37759648240811966,0.3218985055346673,1.416199803352356,0.2729211880653903,0.37759648240811966,0.75
+396,杭州市,长三角,hangzhoushi,Hangzhoushi,Rogers & Hacker 2025 city ADM2 benchmark,0.7272727272727273,0.0114089786330051,0.03636363636363637,0.0773618874134437,0.9197950959205629,0.01568734562038201,0.05,0.75
+400,厦门市,其他城市,xiamenshi,Xiamenshi,Rogers & Hacker 2025 city ADM2 benchmark,0.3333333333333333,0.2045665811939568,0.23112434939534732,0.1474389914718462,2.7819247245788574,0.6136997435818704,0.693373048186042,0.75
+407,龙岩市,其他城市,longyanshi,Longyanshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+413,南平市,其他城市,nanpingshi,Nanpingshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+414,漳州市,其他城市,zhangzhoushi,Zhangzhoushi,Rogers & Hacker 2025 city ADM2 benchmark,0.3333333333333333,0.0085394661052808,0.021344831248030053,0.0088531112265324,1.306919813156128,0.0256183983158424,0.06403449374409016,0.75
+415,三明市,其他城市,sanmingshi,Sanmingshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+416,宁德市,其他城市,ningdeshi,Ningdeshi,Rogers & Hacker 2025 city ADM2 benchmark,0.1428571428571428,0.096439175470102,0.1063936250520972,0.0290361074449604,2.2849416732788086,0.6750742282907143,0.7447553753646807,0.75
+418,菏泽市,其他城市,hezeshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+419,临沂市,其他城市,linyishi,Linyishi,Rogers & Hacker 2025 city ADM2 benchmark,0.3636363636363636,0.0,0.01818181818181818,0.0,0.0,0.0,0.05,0.75
+420,聊城市,其他城市,liaochengshi,Liaochengshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+421,烟台市,其他城市,yantaishi,Yantaishi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.1040824093464442,0.0,0.0368277096858261,1.1635698080062866,1.0,0.0,0.75
+425,滨州市,其他城市,binzhoushi,Binzhoushi,Rogers & Hacker 2025 city ADM2 benchmark,1.0,0.0,0.05,0.0,0.0,0.0,0.05,0.75
+428,枣庄市,其他城市,zaozhuangshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+429,泰安市,其他城市,taianshi,Taianshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+43,泉州市,其他城市,quanzhoushi,Quanzhoushi,Rogers & Hacker 2025 city ADM2 benchmark,0.1,0.228461331772482,0.18582730482259663,0.0960568310903573,1.9883333444595337,2.28461331772482,1.8582730482259662,0.75
+430,青岛市,其他城市,qingdaoshi,Qingdaoshi,Rogers & Hacker 2025 city ADM2 benchmark,0.4444444444444444,0.221145392439148,0.2633072346221484,0.1460490822869916,2.750939130783081,0.497577132988083,0.5924412778998339,0.75
+431,威海市,其他城市,weihaishi,Weihaishi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.1493859261949378,0.0,0.0630951639308324,2.1724495887756348,1.0,0.0,0.75
+432,德州市,其他城市,dezhoushi,Dezhoushi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+433,东营市,其他城市,dongyingshi,Dongyingshi,Rogers & Hacker 2025 city ADM2 benchmark,1.0,0.4347820093798268,0.5354311996703869,0.438515426198776,0.945767343044281,0.4347820093798268,0.5354311996703869,0.75
+434,济宁市,其他城市,jiningshi,Jiningshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+435,潍坊市,其他城市,weifangshi,Weifangshi,Rogers & Hacker 2025 city ADM2 benchmark,0.1818181818181818,0.0108591455528479,0.021966257401213957,0.0692434769308709,1.0796512365341189,0.05972530054066346,0.12081441570667678,0.75
+436,济南市,其他城市,jinanshi,Jinanshi,Rogers & Hacker 2025 city ADM2 benchmark,0.1,0.0,0.005000000000000001,0.0,0.0,0.0,0.05,0.75
+437,日照市,其他城市,rizhaoshi,Rizhaoshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0366287370174461,0.0,0.0292367000594994,2.0109219551086426,1.0,0.0,0.75
+438,淄博市,其他城市,ziboshi,Ziboshi,Rogers & Hacker 2025 city ADM2 benchmark,0.5714285714285714,0.0,0.02857142857142857,0.0,0.0,0.0,0.05,0.75
+44,安顺市,其他城市,anshunshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+457,东莞市,珠三角,dongguanshi,Dongguanshi,Rogers & Hacker 2025 city ADM2 benchmark,1.0,0.1603367023796189,0.25338138778032926,0.181307570897531,2.2814416885375977,0.1603367023796189,0.25338138778032926,0.75
+458,汕头市,其他城市,shantoushi,Shantoushi,Rogers & Hacker 2025 city ADM2 benchmark,0.4,0.2867663224813867,0.31164567777801866,0.4283615141070919,1.9034881591796875,0.7169158062034667,0.7791141944450466,0.75
+46,六盘水市,其他城市,liupanshuishi,Liupanshuishi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+462,肇庆市,珠三角,zhaoqingshi,Zhaoqingshi,Rogers & Hacker 2025 city ADM2 benchmark,0.6666666666666666,0.0091700474753915,0.03333333333333333,0.0158476549381271,1.48809814453125,0.01375507121308725,0.05,0.75
+463,梅州市,其他城市,meizhoushi,Meizhoushi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+464,韶关市,其他城市,shaoguanshi,Shaoguanshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+465,湛江市,其他城市,zhanjiangshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.3333333333333333,0.12621819203554896,0.16090189262709037,,,0.3786545761066469,0.48270567788127117,0.75
+466,中山市,珠三角,zhongshanshi,Zhongshanshi,Rogers & Hacker 2025 city ADM2 benchmark,1.0,0.4897731073136986,0.5854586153266853,0.5719644735834725,1.9891839027404783,0.4897731073136986,0.5854586153266853,0.75
+467,深圳市,珠三角,shenzhenshi,Shenzhenshi,Rogers & Hacker 2025 city ADM2 benchmark,0.8888888888888888,0.1962147699732243,0.2862599829506558,0.1295297700706915,2.82966685295105,0.22074161621987734,0.3220424808194878,0.75
+468,云浮市,其他城市,yunfushi,Yunfushi,Rogers & Hacker 2025 city ADM2 benchmark,1.0,0.0001128421442427,0.05,0.0001730270472893,2.084179639816284,0.0001128421442427,0.05,0.75
+469,潮州市,其他城市,chaozhoushi,Chaozhoushi,Rogers & Hacker 2025 city ADM2 benchmark,0.3333333333333333,0.103053440428773,0.13820270955365407,0.058886763350888,0.9143018126487732,0.30916032128631904,0.41460812866096225,0.75
+470,河源市,其他城市,heyuanshi,Heyuanshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+471,清远市,其他城市,qingyuanshi,Qingyuanshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0004825284110707,0.0,0.0003483715394206,1.4781407117843628,1.0,0.0,0.75
+473,阳江市,其他城市,yangjiangshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.75,0.12621819203554896,0.19706376779222912,,,0.1682909227140653,0.2627516903896388,0.75
+474,佛山市,珠三角,foshanshi,Foshanshi,Rogers & Hacker 2025 city ADM2 benchmark,1.0,0.0531079768435124,0.1106292117313251,0.1132109169556191,0.9306155443191528,0.0531079768435124,0.1106292117313251,0.75
+475,揭阳市,其他城市,jieyangshi,Jieyangshi,Rogers & Hacker 2025 city ADM2 benchmark,0.25,0.2034355540170518,0.21419293614085955,0.136782901142762,1.184127688407898,0.8137422160682072,0.8567717445634382,0.75
+476,惠州市,珠三角,huizhoushi,Huizhoushi,Rogers & Hacker 2025 city ADM2 benchmark,0.5,0.0069216324927525,0.025,0.0036543664369225,3.7702226638793945,0.013843264985505,0.05,0.75
+477,汕尾市,其他城市,shanweishi,,Rogers & Hacker 2025 China positive ADM2 mean,0.6666666666666666,0.12621819203554896,0.19134567552953974,,,0.18932728805332344,0.2870185132943096,0.75
+478,广州市,珠三角,guangzhoushi,Guangzhoushi,Rogers & Hacker 2025 city ADM2 benchmark,1.0,0.1631163308190272,0.25666880156757377,0.1613449075882634,1.4285231828689575,0.1631163308190272,0.25666880156757377,0.75
+48,贵阳市,其他城市,guiyangshi,Guiyangshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+487,北海市,其他城市,beihaishi,Beihaishi,Rogers & Hacker 2025 city ADM2 benchmark,0.5,0.0459070171535173,0.08339726482912012,0.1102186253488772,2.559950351715088,0.0918140343070346,0.16679452965824024,0.75
+489,崇左市,其他城市,chongzuoshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+49,黔南布依族苗族自治州,其他城市,qiannanbuyizumiaozushi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+490,贵港市,其他城市,guigangshi,Guigangshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+491,河池市,其他城市,hechishi,Hechishi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+493,防城港市,其他城市,fangchenggangshi,Fangchenggangshi,Rogers & Hacker 2025 city ADM2 benchmark,0.6666666666666666,0.0788841596361508,0.13449914937729468,0.0702621314931277,3.2444162368774414,0.1183262394542262,0.20174872406594205,0.75
+495,贺州市,其他城市,hezhoushi,Hezhoushi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+496,百色市,其他城市,baiseshi,Baiseshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+498,南宁市,其他城市,nanningshi,Nanningshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+499,梧州市,其他城市,wuzhoushi,Wuzhoushi,Rogers & Hacker 2025 city ADM2 benchmark,0.3333333333333333,0.0009993544303471,0.016666666666666666,0.0030533723635205,1.5054439306259155,0.0029980632910413,0.05,0.75
+50,黔东南苗族侗族自治州,其他城市,qiandongnanmiaozudongzushi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+500,钦州市,其他城市,qinzhoushi,Qinzhoushi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0980849186819406,0.0,0.05882557692,2.7325947284698486,1.0,0.0,0.75
+501,来宾市,其他城市,laibinshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+509,三亚市,其他城市,sanyashi,,Rogers & Hacker 2025 China positive ADM2 mean,0.25,0.12621819203554896,0.14973608311749462,,,0.5048727681421958,0.5989443324699785,0.75
+51,毕节市,其他城市,bijieshi,Bijieshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+512,昌江黎族自治县,其他城市,changjianglizuzizhishi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+513,儋州市,其他城市,danzhoushi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+514,临高县,其他城市,lingaoshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+519,万宁市,其他城市,wanningshi,Wanningshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.1205123013895214,0.0,0.0502915991269741,2.013694524765014,1.0,0.0,0.75
+52,铜仁市,其他城市,tongrenshi,Tongrenshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+520,东方市,其他城市,dongfangshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+523,海口市,其他城市,haikoushi,Haikoushi,Rogers & Hacker 2025 city ADM2 benchmark,0.75,0.0153658945630574,0.04061474234608667,0.0966364279693232,2.479953527450561,0.020487859417409868,0.054152989794782225,0.75
+525,白沙黎族自治县,其他城市,baishalizuzizhishi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+526,琼海市,其他城市,qionghaishi,Qionghaishi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0284849187009229,0.0,0.0361876094409982,2.1478989124298096,1.0,0.0,0.75
+527,澄迈县,其他城市,chengmaishi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+528,陵水黎族自治县,其他城市,lingshuilizuzizhishi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+529,乐东黎族自治县,其他城市,ledonglizuzizhishi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+53,遵义市,其他城市,zunyishi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+530,曲靖市,其他城市,qujingshi,Qujingshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+54,红河哈尼族彝族自治州,其他城市,honghehanizuyizushi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+542,文昌市,其他城市,wenchangshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+549,南通市,长三角,nantongshi,Nantongshi,Rogers & Hacker 2025 city ADM2 benchmark,1.0,0.0551177367871058,0.1137544859910072,0.1089490532918436,1.1070058345794678,0.0551177367871058,0.1137544859910072,0.75
+55,普洱市,其他城市,puershi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+56,玉溪市,其他城市,yuxishi,Yuxishi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+57,临沧市,其他城市,lincangshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+578,盘锦市,其他城市,panjinshi,Panjinshi,Rogers & Hacker 2025 city ADM2 benchmark,1.0,0.0324245113629974,0.0764108586493608,0.1284296207929217,0.6264304518699646,0.0324245113629974,0.0764108586493608,0.75
+581,上海市,长三角,shanghaishi,Shanghaishi,Rogers & Hacker 2025 city ADM2 benchmark,1.0,0.175728195742406,0.2714132762762379,0.2723490884035404,0.7407757043838501,0.175728195742406,0.2714132762762379,0.75
+586,珠海市,珠三角,zhuhaishi,Zhuhaishi,Rogers & Hacker 2025 city ADM2 benchmark,1.0,0.1683111943326446,0.26277542750703914,0.3216054330092945,2.978512048721313,0.1683111943326446,0.26277542750703914,0.75
+59,保山市,其他城市,baoshanshi,Baoshanshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+596,台州市,长三角,taizhoushi,Taizhoushi,Rogers & Hacker 2025 city ADM2 benchmark,0.2222222222222222,0.5098574801242727,0.4142699843953235,0.3350323295797849,2.02966046333313,2.294358660559227,1.8642149297789559,0.75
+6,黔西南布依族苗族自治州,其他城市,qianxinanbuyizumiaozushi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+60,楚雄彝族自治州,其他城市,chuxiongyizushi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+602,福州市,其他城市,fuzhoushi,Fuzhoushi,Rogers & Hacker 2025 city ADM2 benchmark,0.4615384615384615,0.2517250449858056,0.2929184955310465,0.1308820496638848,1.6180272102355957,0.5454042641359121,0.6346567403172674,0.75
+609,莆田市,其他城市,putianshi,Putianshi,Rogers & Hacker 2025 city ADM2 benchmark,0.8,0.2124707650724884,0.2959694483593673,0.2395916268207922,1.4879425764083862,0.2655884563406105,0.3699618104492091,0.75
+61,昆明市,其他城市,kunmingshi,Kunmingshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+612,江门市,珠三角,jiangmenshi,Jiangmenshi,Rogers & Hacker 2025 city ADM2 benchmark,1.0,0.2277246355978504,0.3296533639370508,0.2818061122581877,1.7975269556045532,0.2277246355978504,0.3296533639370508,0.75
+613,唐山市,京津冀,tangshanshi,Tangshanshi,Rogers & Hacker 2025 city ADM2 benchmark,0.2857142857142857,0.0,0.014285714285714285,0.0,0.0,0.0,0.05,0.75
+615,邵阳市,其他城市,shaoyangshi,Shaoyangshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+618,怀化市,其他城市,huaihuashi,Huaihuashi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+62,大理白族自治州,其他城市,dalibaizushi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+620,桂林市,其他城市,guilinshi,Guilinshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+621,柳州市,其他城市,liuzhoushi,Liuzhoushi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+622,玉林市,其他城市,yulinshi,Yulinshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+624,茂名市,其他城市,maomingshi,Maomingshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0484731051581884,0.0,0.0617337066701548,0.8161739706993103,1.0,0.0,0.75
+627,昆玉市,其他城市,kunyushi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+63,文山壮族苗族自治州,其他城市,wenshanzhuangzumiaozushi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+64,丽江市,其他城市,lijiangshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+66,昭通市,其他城市,zhaotongshi,Zhaotongshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+67,迪庆藏族自治州,其他城市,diqingzangzushi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+68,吉安市,其他城市,jianshi,Jianshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+69,萍乡市,其他城市,pingxiangshi,Pingxiangshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+7,西双版纳傣族自治州,其他城市,xishuangbannadaizushi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+70,新余市,其他城市,xinyushi,Xinyushi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+71,抚州市,长江中游,fuzhoushi,Fuzhoushi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.2517250449858056,0.0,0.1308820496638848,1.6180272102355957,1.0,0.0,0.75
+72,鹰潭市,其他城市,yingtanshi,Yingtanshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+73,宜春市,长江中游,yichunshi,Yichunshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+74,南昌市,长江中游,nanchangshi,Nanchangshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+75,上饶市,长江中游,shangraoshi,Shangraoshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+76,景德镇市,其他城市,jingdezhenshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+77,九江市,长江中游,jiujiangshi,Jiujiangshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+78,永州市,其他城市,yongzhoushi,Yongzhoushi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+79,衡阳市,其他城市,hengyangshi,Hengyangshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+8,赣州市,其他城市,ganzhoushi,Ganzhoushi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+81,株洲市,长江中游,zhuzhoushi,Zhuzhoushi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+82,湘潭市,长江中游,xiangtanshi,Xiangtanshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+83,娄底市,其他城市,loudishi,Loudishi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+84,长沙市,长江中游,changshashi,Changshashi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+86,益阳市,其他城市,yiyangshi,Yiyangshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+87,湘西土家族苗族自治州,其他城市,xiangxitujiazumiaozushi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+88,张家界市,其他城市,zhangjiajieshi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+89,岳阳市,长江中游,yueyangshi,Yueyangshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+9,郴州市,其他城市,chenzhoushi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+90,常德市,其他城市,changdeshi,Changdeshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+93,丽水市,其他城市,lishuishi,Lishuishi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+94,黄石市,长江中游,huangshishi,Huangshishi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+95,仙桃市,其他城市,xiantaoshi,Xiantaoshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+96,鄂州市,长江中游,ezhoushi,Ezhoushi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+97,潜江市,其他城市,qianjiangshi,Qianjiangshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
+98,荆州市,其他城市,jingzhoushi,,Rogers & Hacker 2025 China positive ADM2 mean,0.0,0.12621819203554896,0.0,,,1.0,0.0,0.75
+99,天门市,其他城市,tianmenshi,Tianmenshi,Rogers & Hacker 2025 city ADM2 benchmark,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.75
