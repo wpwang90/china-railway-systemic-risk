@@ -17,7 +17,6 @@ src/
   04_city_aggregation_helpers.py           Shared city aggregation and plotting helpers.
   05_generate_main_figures.py              Generate Figs. 1-5 and supplementary diagnostics.
   figure*_*.py                             Figure-specific scripts kept for transparency.
-  build_manuscript_docx.py                 Build the manuscript draft with embedded figures.
 docs/
   data_availability.md                     Public data sources and derived-data policy.
   methods_overview.md                      Short description of PLP, SLP and ILP calculations.
